@@ -1,0 +1,272 @@
+{
+  "goal": "Reduce Weight",
+  "days_per_week": 4,
+  "weekly_plan": {
+    "Monday": {
+      "focus": "Full Body HIIT",
+      "duration_minutes": 45,
+      "exercises": [
+        {
+          "name": "Jumping Jacks",
+          "sets": 3,
+          "reps_or_duration": "45 seconds",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "full body",
+            "cardio"
+          ],
+          "tip": "Land softly on the balls of your feet to reduce joint impact."
+        },
+        {
+          "name": "Bodyweight Squats",
+          "sets": 3,
+          "reps_or_duration": "15 reps",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "quadriceps",
+            "glutes",
+            "hamstrings"
+          ],
+          "tip": "Keep chest up and knees tracking over toes."
+        },
+        {
+          "name": "Push-Ups",
+          "sets": 3,
+          "reps_or_duration": "12 reps",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "chest",
+            "shoulders",
+            "triceps"
+          ],
+          "tip": "Maintain a straight line from head to heels; drop to knees if needed."
+        },
+        {
+          "name": "Mountain Climbers",
+          "sets": 3,
+          "reps_or_duration": "40 seconds",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "core",
+            "shoulders",
+            "cardio"
+          ],
+          "tip": "Drive knees toward chest quickly while keeping hips low."
+        },
+        {
+          "name": "Plank",
+          "sets": 3,
+          "reps_or_duration": "45 seconds",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "core",
+            "shoulders"
+          ],
+          "tip": "Engage glutes and keep hips level with shoulders."
+        }
+      ]
+    },
+    "Tuesday": {
+      "focus": "Lower Body Strength",
+      "duration_minutes": 45,
+      "exercises": [
+        {
+          "name": "Goblet Squats",
+          "sets": 3,
+          "reps_or_duration": "12 reps",
+          "rest_seconds": 45,
+          "muscles_targeted": [
+            "quadriceps",
+            "glutes",
+            "hamstrings"
+          ],
+          "tip": "Hold weight close to chest; sit back into heels."
+        },
+        {
+          "name": "Romanian Deadlifts",
+          "sets": 3,
+          "reps_or_duration": "10 reps",
+          "rest_seconds": 45,
+          "muscles_targeted": [
+            "hamstrings",
+            "glutes",
+            "lower back"
+          ],
+          "tip": "Hinge at hips with slight knee bend; keep back flat."
+        },
+        {
+          "name": "Walking Lunges",
+          "sets": 3,
+          "reps_or_duration": "12 reps per leg",
+          "rest_seconds": 45,
+          "muscles_targeted": [
+            "quadriceps",
+            "glutes",
+            "hamstrings"
+          ],
+          "tip": "Step far enough so front knee stays above ankle."
+        },
+        {
+          "name": "Glute Bridges",
+          "sets": 3,
+          "reps_or_duration": "15 reps",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "glutes",
+            "hamstrings"
+          ],
+          "tip": "Squeeze glutes at top; avoid overarching lower back."
+        },
+        {
+          "name": "Calf Raises",
+          "sets": 3,
+          "reps_or_duration": "20 reps",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "calves"
+          ],
+          "tip": "Pause at top for 1 second; lower slowly."
+        }
+      ]
+    },
+    "Wednesday": {
+      "focus": "Upper Body Strength & Core",
+      "duration_minutes": 45,
+      "exercises": [
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 3,
+          "reps_or_duration": "10 reps",
+          "rest_seconds": 45,
+          "muscles_targeted": [
+            "chest",
+            "shoulders",
+            "triceps"
+          ],
+          "tip": "Retract shoulder blades; lower weights to mid-chest."
+        },
+        {
+          "name": "Bent-Over Rows",
+          "sets": 3,
+          "reps_or_duration": "12 reps",
+          "rest_seconds": 45,
+          "muscles_targeted": [
+            "upper back",
+            "lats",
+            "biceps"
+          ],
+          "tip": "Keep torso stable; pull elbows toward hips."
+        },
+        {
+          "name": "Overhead Press",
+          "sets": 3,
+          "reps_or_duration": "10 reps",
+          "rest_seconds": 45,
+          "muscles_targeted": [
+            "shoulders",
+            "triceps"
+          ],
+          "tip": "Brace core; press straight up without arching back."
+        },
+        {
+          "name": "Tricep Dips (bench)",
+          "sets": 3,
+          "reps_or_duration": "12 reps",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "triceps"
+          ],
+          "tip": "Keep elbows close to body; lower until upper arms parallel."
+        },
+        {
+          "name": "Russian Twists",
+          "sets": 3,
+          "reps_or_duration": "20 reps total",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "obliques",
+            "core"
+          ],
+          "tip": "Rotate torso, not just arms; keep feet lifted if possible."
+        }
+      ]
+    },
+    "Thursday": {
+      "focus": "Steady-State Cardio & Core",
+      "duration_minutes": 45,
+      "exercises": [
+        {
+          "name": "Brisk Walking / Light Jog",
+          "sets": 1,
+          "reps_or_duration": "30 minutes",
+          "rest_seconds": 0,
+          "muscles_targeted": [
+            "cardio",
+            "legs"
+          ],
+          "tip": "Maintain conversational pace; swing arms naturally."
+        },
+        {
+          "name": "Bird Dog",
+          "sets": 3,
+          "reps_or_duration": "12 reps per side",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "core",
+            "lower back",
+            "glutes"
+          ],
+          "tip": "Extend opposite arm and leg; keep hips square."
+        },
+        {
+          "name": "Side Plank",
+          "sets": 3,
+          "reps_or_duration": "30 seconds per side",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "obliques",
+            "core",
+            "shoulders"
+          ],
+          "tip": "Stack feet; lift hips to form straight line."
+        },
+        {
+          "name": "Dead Bug",
+          "sets": 3,
+          "reps_or_duration": "10 reps per side",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "core",
+            "hip flexors"
+          ],
+          "tip": "Press lower back into floor; move opposite arm/leg slowly."
+        },
+        {
+          "name": "Standing March with High Knees",
+          "sets": 3,
+          "reps_or_duration": "45 seconds",
+          "rest_seconds": 30,
+          "muscles_targeted": [
+            "cardio",
+            "core",
+            "hip flexors"
+          ],
+          "tip": "Drive knees up to hip height; pump arms."
+        }
+      ]
+    }
+  },
+  "generated_date": "2026-07-13",
+  "sources": [
+    "https://www.verywellfit.com/easy-weight-loss-workouts-for-beginners-3495986",
+    "https://www.verywellfit.com/beginners-weight-loss-weight-training-3498343",
+    "https://www.healthline.com/health/best-full-body-workouts-for-weight-loss",
+    "https://www.healthline.com/health/fitness-exercise/free-weight-exercises",
+    "https://www.womenshealthmag.com/uk/fitness/fat-loss/a44128707/best-exercise-to-lose-weight",
+    "https://www.healthline.com/health/fitness/4-week-workout-plan-for-weight-loss",
+    "https://www.womenshealthmag.com/fitness/a70382615/4-day-workout-splits-sample-plan",
+    "https://www.healthline.com/nutrition/workout-routine-for-men",
+    "https://www.menshealth.com/fitness/a63202993/body-recomposition-workout-plan"
+  ],
+  "note": "POC \u2014 always consult a healthcare professional before starting a new exercise program."
+}
